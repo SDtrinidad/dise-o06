@@ -13,8 +13,8 @@ HOLA, SE QUE HA PASADO MUCHO TIEMPO PERO TE SIGO EXTRAÑANDO COMO EL PRIMER DIA
 
 ## How to test
 
-Explain how to use your project
+TE EXTRAÑO
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+SIEMPRE SERAS EL AMOR DE MI VIDA
